@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Virtual environments ---
+.venv/
+venv/
+ENV/
+.env/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Data & generated outputs (don’t commit participant data or large outputs) ---
+# Raw participant logs
+/data/*.csv
+
+# PsychoPy outputs / generated assets
+/output/
+/output2/
+
+# If you really want to track some outputs, remove the lines above and consider Git LFS.
+
+# --- Jupyter ---
+.ipynb_checkpoints/
